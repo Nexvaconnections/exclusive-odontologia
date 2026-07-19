@@ -29,8 +29,7 @@ body {
 
 /* --- DOBRA 1: ATENDIMENTO IMEDIATO --- */
 .header-section {
-    height: calc(100vh - 70px);
-    /* Deixa exatamente uma sobra para a próxima seção aparecer na base */
+    height: 80vh; /* Ajustado de calc/100vh para 80vh para vencer a barra dinâmica do Chrome */
     display: flex;
     flex-direction: column;
     justify-content: center;
