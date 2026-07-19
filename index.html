@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Odontologia — Conexão Premium</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="img/logo.ico" type="image/x-icon">
+    
+</head>
+<body>
+
+    <!-- DOBRA 1: LOGO FIXA EM ALTA DEFINIÇÃO -->
+    <section class="header-section">
+        <div class="logo-container">
+            <img src="img/logo-odonto.png" alt="Exclusive Odontologia" class="logo-img">
+        </div>
+
+        <h1 class="clinic-name">Exclusive Odontologia</h1>
+        <p class="clinic-tagline">17 Anos de Excelência</p>
+        
+        <a href="https://api.whatsapp.com/send?phone=5514996451903&text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação%20exclusiva." class="btn-principal" target="_blank">
+            ✦ INICIAR ATENDIMENTO VIP
+        </a>
+    </section>
+
+    <!-- DOBRA 2: INSTINTO VISUAL (MECÂNICA DE ABAS) -->
+    <section class="content-section">
+        <h2 class="section-title">A Transformação <span>Exclusive Odontologia</span></h2>
+        
+        <div class="tabs-container">
+            <button class="tab-btn active" id="tabImplantes" onclick="switchTratamento('implantes')">Implantes</button>
+            <button class="tab-btn" id="tabClareamento" onclick="switchTratamento('clareamento')">Clareamento</button>
+        </div>
+        
+        <div class="mini-slider" id="sorrisoSlider">
+            <div class="slider-pane" id="sorrisoAfter" class="slider-pane pane-after"></div>
+            <div class="slider-pane pane-before" id="sorrisoBefore"></div>
+            <div class="slider-bar" id="sorrisoBar">
+                <div class="slider-indicator">ARRRASTE</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOBRA 3: EXPERIÊNCIA E SATISFAÇÃO (PROVA SOCIAL) -->
+    <section class="feedback-section">
+        <h2 class="section-title">A Experiência <span>Exclusive Odontologia</span></h2>
+        
+        <div class="feedback-carousel">
+            <div class="feedback-card">
+                <div class="stars">★★★★★</div>
+                <p class="feedback-text">"Atendimento impecável do início ao fim. A estrutura da clínica transmite muita segurança e o resultado do meu tratamento superou todas as expectativas."</p>
+                <div class="patient-info">
+                    <div class="patient-avatar">MA</div>
+                    <span class="patient-name">Mariana Almeida</span>
+                </div>
+            </div>
+            <div class="feedback-card">
+                <div class="stars">★★★★★</div>
+                <p class="feedback-text">"Profissionais extremamente qualificados. Fiz o meu alinhamento e as lentes de contato na clínica e o cuidado estético deles com o sorriso é impressionante."</p>
+                <div class="patient-info">
+                    <div class="patient-avatar">RC</div>
+                    <span class="patient-name">Rodrigo Cavalcanti</span>
+                </div>
+            </div>
+            <div class="feedback-card">
+                <div class="stars">★★★★★</div>
+                <p class="feedback-text">"A melhor estrutura odontológica de Recife. Pontualidade britânica e um atendimento VIP que você não encontra em nenhum outro consultório."</p>
+                <div class="patient-info">
+                    <div class="patient-avatar">FB</div>
+                    <span class="patient-name">Fernanda Borges</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOBRA 4: TRATAMENTOS ESPECÍFICOS -->
+    <section class="services-section">
+        <h2 class="section-title" style="margin-bottom: 15px;">Selecione o seu <span>Objetivo</span></h2>
+        
+        <a href="https://api.whatsapp.com/send?phone=5514996451903&text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Invisalign." class="btn-sub-service" target="_blank">
+            <span>Alinhamento com Invisalign</span>
+            <span class="arrow">➔</span>
+        </a>
+
+        <a href="https://api.whatsapp.com/send?phone=5514996451903&text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20Lentes%20de%20Contato." class="btn-sub-service" target="_blank">
+            <span>Estética com Lentes/Facetas</span>
+            <span class="arrow">➔</span>
+        </a>
+
+        <a href="https://api.whatsapp.com/send?phone=5514996451903&text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Implantes." class="btn-sub-service" target="_blank">
+            <span>Reabilitação com Implantes</span>
+            <span class="arrow">➔</span>
+        </a>
+
+        <a href="https://api.whatsapp.com/send?phone=5514996451903&text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20avaliar%20o%20meu%20caso%20com%20um%20especialista." class="btn-sub-service btn-coringa" target="_blank">
+            <span>Outros Tratamentos e Avaliação Geral</span>
+            <span class="arrow">➔</span>
+        </a>
+    </section>
+
+    <!-- FOOTER CORPORATIVO -->
+    <footer>
+        <div class="footer-legal-text">
+            <span class="footer-highlight">© 2026 Exclusive Odontologia. Todos os direitos reservados.</span>
+            <span>Clínica de Especialidades — EPAO 513</span>
+            <span style="font-size: 0.6rem; margin-top: 10px; opacity: 0.5;">Desenvolvido por Nexva Connections</span>
+        </div>
+    </footer>
+
+    <!-- LÓGICA DE INTERAÇÃO -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
